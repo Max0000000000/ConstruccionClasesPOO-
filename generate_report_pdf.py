@@ -356,15 +356,15 @@ def create_report():
     pdf.multi_cell(0, 5, pdf.txt(
         "El código completo del proyecto se encuentra organizado bajo las mejores prácticas de C# y .NET 8.0.\n\n"
         "Puedes revisar el repositorio público del proyecto en el siguiente enlace:\n"
-        "  * Repositorio GitHub: https://github.com/maxcu/ClasesMultiasignaturaApp\n\n"
+        "  * Repositorio GitHub: https://github.com/Max0000000000/ConstruccionClasesPOO\n\n"
         "Instrucciones de descarga y ejecución:\n"
-        "  1. Clonar el repositorio: git clone https://github.com/maxcu/ClasesMultiasignaturaApp.git\n"
+        "  1. Clonar el repositorio: git clone https://github.com/Max0000000000/ConstruccionClasesPOO.git\n"
         "  2. Abrir la carpeta del proyecto en Visual Studio 2022.\n"
         "  3. Presionar F5 para compilar y ejecutar la aplicación Windows Forms."
     ))
 
     # Guardar archivo PDF en la ruta especificada
-    target_path = r"C:\Users\maxcu\.gemini\antigravity\scratch\ClasesMultiasignaturaApp\Reporte_Actividades_POO.pdf"
+    target_path = r"C:\Users\maxcu\.gemini\antigravity\scratch\ConstruccionClasesPOO\Reporte_Actividades_POO.pdf"
     pdf.output(target_path)
     print(f"PDF creado con éxito en: {target_path}")
 

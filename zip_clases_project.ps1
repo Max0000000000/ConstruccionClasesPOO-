@@ -1,6 +1,6 @@
-$src = "C:\Users\maxcu\.gemini\antigravity\scratch\ClasesMultiasignaturaApp"
-$temp = "C:\Users\maxcu\.gemini\antigravity\scratch\ClasesMultiasignaturaApp-temp"
-$zipPath = "C:\Users\maxcu\.gemini\antigravity\scratch\ClasesMultiasignaturaApp-proyecto.zip"
+$src = "C:\Users\maxcu\.gemini\antigravity\scratch\ConstruccionClasesPOO"
+$temp = "C:\Users\maxcu\.gemini\antigravity\scratch\ConstruccionClasesPOO-temp"
+$zipPath = "C:\Users\maxcu\.gemini\antigravity\scratch\ConstruccionClasesPOO-proyecto.zip"
 
 if (Test-Path $temp) {
     Remove-Item -Recurse -Force $temp
@@ -31,7 +31,7 @@ $desktops = @(
 $copied = $false
 foreach ($desktop in $desktops) {
     if (Test-Path $desktop) {
-        Copy-Item -Path $zipPath -Destination "$desktop\ClasesMultiasignaturaApp-proyecto.zip" -Force
+        Copy-Item -Path $zipPath -Destination "$desktop\ConstruccionClasesPOO-proyecto.zip" -Force
         Write-Host "Copiado exitosamente al Escritorio en: $desktop"
         $copied = $true
     }
